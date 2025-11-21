@@ -20,6 +20,7 @@
 		FA7F15CF2ECDE9CB000120D0 /* BaseRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F15CE2ECDE9CB000120D0 /* BaseRouter.swift */; };
 		FA7F15D12ECEC678000120D0 /* BaseBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F15D02ECEC678000120D0 /* BaseBuilder.swift */; };
 		FA7F15D32ECEC78E000120D0 /* BaseEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7F15D22ECEC78E000120D0 /* BaseEntity.swift */; };
+		FAD6CA5E2ECF3AFF00768534 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD6CA5D2ECF3AFF00768534 /* APIClient.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -56,6 +57,7 @@
 		FA7F15CE2ECDE9CB000120D0 /* BaseRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseRouter.swift; sourceTree = "<group>"; };
 		FA7F15D02ECEC678000120D0 /* BaseBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseBuilder.swift; sourceTree = "<group>"; };
 		FA7F15D22ECEC78E000120D0 /* BaseEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseEntity.swift; sourceTree = "<group>"; };
+		FAD6CA5D2ECF3AFF00768534 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -114,6 +116,7 @@
 				FA7F15CE2ECDE9CB000120D0 /* BaseRouter.swift */,
 				FA7F15D02ECEC678000120D0 /* BaseBuilder.swift */,
 				FA7F15D22ECEC78E000120D0 /* BaseEntity.swift */,
+				FAD6CA5D2ECF3AFF00768534 /* APIClient.swift */,
 				FA7F15A22ECDE382000120D0 /* Assets.xcassets */,
 				FA7F15A42ECDE382000120D0 /* Preview Content */,
 			);
@@ -283,6 +286,7 @@
 				FA7F15A12ECDE380000120D0 /* ContentView.swift in Sources */,
 				FA7F15CB2ECDE652000120D0 /* BasePresenter.swift in Sources */,
 				FA7F159F2ECDE380000120D0 /* baseviperApp.swift in Sources */,
+				FAD6CA5E2ECF3AFF00768534 /* APIClient.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

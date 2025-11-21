@@ -10,7 +10,7 @@ import SwiftUI
 struct BaseBuilder {
     static func build() -> some View {
         let presenter = BasePresenter()
-        let interactor = BaseInteractor()
+        let interactor = BaseInteractor(apiClient: APIClient())
         let router = BaseRouter()
 
         presenter.interactor = interactor

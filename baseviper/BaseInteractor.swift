@@ -10,15 +10,23 @@ import Foundation
 class BaseInteractor: BaseInteractorInputProtocol {
 
     weak var presenter: BaseInteractorOutputProtocol?
+    private let apiClient: APIClientProtocol
+
+    init(apiClient: APIClientProtocol = APIClient()) {
+        self.apiClient = apiClient
+    }
 
     func fetchData() {
         // Simulasi API
-        let success = true
+        Task {
+            do {
+                let url = URL(string: "https://jsonplaceholder.typicode.com/posts/1")!
+                let post: BaseEntity = try await apiClient.get(url)
 
-        if success {
-            presenter?.didFetchData("Hello from Interactor")
-        } else {
-            presenter?.didFail(error: "Failed to fetch")
+                presenter?.didFetchData(post.title)
+            } catch {
+                presenter?.didFail(error: "Failed to load data: \(error.localizedDescription)")
+            }
         }
     }
 }

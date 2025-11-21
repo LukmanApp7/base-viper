@@ -9,11 +9,15 @@ import SwiftUI
 
 struct ContentView: View {
     @StateObject var presenter: BasePresenter
-    var body: some View {
-        VStack(spacing: 16) {
-            Text(presenter.message)
-                .font(.title)
-                .padding()
+    var body: some View {        
+        VStack(spacing: 20) {
+            if presenter.message.isEmpty {
+                ProgressView("Loading...")
+            } else {
+                Text(presenter.message)
+                    .font(.title)
+                    .padding()
+            }
 
             if let error = presenter.error {
                 Text(error)
@@ -24,6 +28,7 @@ struct ContentView: View {
                 presenter.router?.navigateToNext()
             }
         }
+        .padding()
         .onAppear {
             presenter.onAppear()
         }

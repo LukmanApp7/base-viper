@@ -7,7 +7,9 @@
 
 import Foundation
 
-struct BaseEntity: Identifiable {
-    let id = UUID()
+struct BaseEntity: Decodable, Identifiable {
+    let id: Int
     let title: String
+    let body: String
 }
+
